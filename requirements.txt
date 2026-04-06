@@ -1,0 +1,7 @@
+mcp>=1.0.0
+icalendar
+pytz
+python-dateutil
+uvicorn
+starlette
+sse-starlette
